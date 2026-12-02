@@ -1,0 +1,6 @@
+{
+  "name": "Campus Object Tracker",
+  "description": "Object discovery, cross-camera path tracing, and visual lineage analysis for campus CCTV feeds using YOLO object detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
